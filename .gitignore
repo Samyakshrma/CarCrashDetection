@@ -1,0 +1,54 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+
+# --- Virtual Environment ---
+venv/
+.env/
+.venv/
+
+# --- Jupyter Notebooks ---
+.ipynb_checkpoints/
+*.ipynb_save
+*.nbconvert.ipynb
+
+# --- macOS ---
+.DS_Store
+
+# --- Data and Frames ---
+data/
+frames/
+images/
+*.log
+*.csv
+*.tmp
+*.cache
+*.dat
+
+# --- IDE and Editor Files ---
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# --- Model / Config / Weights (optional, comment out if you need to keep them) ---
+cfg/
+*.weights
+*.onnx
+*.pt
+
+# --- Misc ---
+# Ignore backup or temporary files
+*~
+*.bak
+
+# --- OS / System Files ---
+Thumbs.db
+Desktop.ini
