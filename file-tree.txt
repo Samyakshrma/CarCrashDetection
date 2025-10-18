@@ -1,0 +1,39 @@
+.
+├── accident_detector.ipynb
+├── cfg
+│   └── yolov3.cfg
+├── coco.names
+├── darknet.py
+├── data
+│   └── coco.names
+├── extract_frames.py
+├── file-tree.txt
+├── frames
+│   ├── frame0.jpg
+│   ├── frame99.jpg
+│   └── frame9.jpg
+├── images
+│   ├── cat.jpg
+│   ├── city_scene.jpg
+│   ├── dog2.jpg
+│   ├── dog.jpg
+│   ├── eagle.jpg
+│   ├── food.jpg
+│   ├── giraffe.jpg
+│   ├── horses.jpg
+│   ├── image
+│   ├── motorbike.jpg
+│   ├── person.jpg
+│   ├── surf.jpg
+│   └── wine.jpg
+├── iti
+│   ├── image
+│   └── Title Background.gif
+├── tracker
+│   ├── centroidtracker.py
+│   └── __init__.py
+├── utils.py
+└── weights
+    └── yolov3.weights
+
+8 directories, 1598 files
